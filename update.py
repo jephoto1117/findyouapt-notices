@@ -94,7 +94,7 @@ def soco(p):
 
 
 def git(*a):
-    return subprocess.run(['git', '-C', ROOT, *a], check=True, capture_output=True, text=True, encoding='utf-8', errors='replace').stdout
+    return subprocess.run(['git', '-C', ROOT, *a], check=True, capture_output=True, text=True, encoding='utf-8', errors='replace', creationflags=subprocess.CREATE_NO_WINDOW).stdout
 
 
 def main():
