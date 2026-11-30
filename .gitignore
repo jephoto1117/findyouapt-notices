@@ -1,0 +1,5 @@
+update.log
+cache.json
+last_ok.txt
+*.tmp
+__pycache__/
